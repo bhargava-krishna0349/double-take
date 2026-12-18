@@ -1,0 +1,10 @@
+{
+ "name":"Double Take — Movie dating",
+ "short_name":"Double Take",
+ "start_url":"/",
+ "scope":"/",
+ "display":"standalone",
+ "theme_color":"#110e13",
+ "background_color":"#110e13",
+ "icons":[{"src":"/app192.png","type":"image/png","sizes":"192x192"},{"src":"/app512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}]
+}

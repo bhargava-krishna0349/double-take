@@ -1,0 +1,598 @@
+[
+  {
+    "id": "past-lives",
+    "title": "Past Lives",
+    "year": 2023,
+    "director": "Celine Song",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "before-sunrise",
+    "title": "Before Sunrise",
+    "year": 1995,
+    "director": "Richard Linklater",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "la-la-land",
+    "title": "La La Land",
+    "year": 2016,
+    "director": "Damien Chazelle",
+    "genres": [
+      "Musical",
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "her",
+    "title": "Her",
+    "year": 2013,
+    "director": "Spike Jonze",
+    "genres": [
+      "Romance",
+      "Sci-Fi",
+      "Drama"
+    ]
+  },
+  {
+    "id": "chungking-express",
+    "title": "Chungking Express",
+    "year": 1994,
+    "director": "Wong Kar-wai",
+    "genres": [
+      "Romance",
+      "Crime",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "fallen-angels",
+    "title": "Fallen Angels",
+    "year": 1995,
+    "director": "Wong Kar-wai",
+    "genres": [
+      "Crime",
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "in-the-mood-for-love",
+    "title": "In the Mood for Love",
+    "year": 2000,
+    "director": "Wong Kar-wai",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "lost-in-translation",
+    "title": "Lost in Translation",
+    "year": 2003,
+    "director": "Sofia Coppola",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "interstellar",
+    "title": "Interstellar",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "arrival",
+    "title": "Arrival",
+    "year": 2016,
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "dune",
+    "title": "Dune",
+    "year": 2021,
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Action"
+    ]
+  },
+  {
+    "id": "blade-runner-2049",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Sci-Fi",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "grand-budapest-hotel",
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "director": "Wes Anderson",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Crime"
+    ]
+  },
+  {
+    "id": "fantastic-mr-fox",
+    "title": "Fantastic Mr. Fox",
+    "year": 2009,
+    "director": "Wes Anderson",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "amelie",
+    "title": "Amélie",
+    "year": 2001,
+    "director": "Jean-Pierre Jeunet",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "moonrise-kingdom",
+    "title": "Moonrise Kingdom",
+    "year": 2012,
+    "director": "Wes Anderson",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "eternal-sunshine",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "director": "Michel Gondry",
+    "genres": [
+      "Romance",
+      "Sci-Fi",
+      "Drama"
+    ]
+  },
+  {
+    "id": "portrait-of-a-lady-on-fire",
+    "title": "Portrait of a Lady on Fire",
+    "year": 2019,
+    "director": "Céline Sciamma",
+    "genres": [
+      "Romance",
+      "Drama",
+      "History"
+    ]
+  },
+  {
+    "id": "before-sunset",
+    "title": "Before Sunset",
+    "year": 2004,
+    "director": "Richard Linklater",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "pride-and-prejudice",
+    "title": "Pride & Prejudice",
+    "year": 2005,
+    "director": "Joe Wright",
+    "genres": [
+      "Romance",
+      "Drama",
+      "History"
+    ]
+  },
+  {
+    "id": "spirited-away",
+    "title": "Spirited Away",
+    "year": 2001,
+    "director": "Hayao Miyazaki",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "my-neighbor-totoro",
+    "title": "My Neighbor Totoro",
+    "year": 1988,
+    "director": "Hayao Miyazaki",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "howls-moving-castle",
+    "title": "Howl’s Moving Castle",
+    "year": 2004,
+    "director": "Hayao Miyazaki",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "your-name",
+    "title": "Your Name",
+    "year": 2016,
+    "director": "Makoto Shinkai",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "inception",
+    "title": "Inception",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "genres": [
+      "Sci-Fi",
+      "Thriller",
+      "Action"
+    ]
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "director": "Christopher Nolan",
+    "genres": [
+      "Drama",
+      "History"
+    ]
+  },
+  {
+    "id": "dark-knight",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "director": "Christopher Nolan",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "dune-part-two",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Action"
+    ]
+  },
+  {
+    "id": "parasite",
+    "title": "Parasite",
+    "year": 2019,
+    "director": "Bong Joon Ho",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "memories-of-murder",
+    "title": "Memories of Murder",
+    "year": 2003,
+    "director": "Bong Joon Ho",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "the-handmaiden",
+    "title": "The Handmaiden",
+    "year": 2016,
+    "director": "Park Chan-wook",
+    "genres": [
+      "Thriller",
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "decision-to-leave",
+    "title": "Decision to Leave",
+    "year": 2022,
+    "director": "Park Chan-wook",
+    "genres": [
+      "Romance",
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "lady-bird",
+    "title": "Lady Bird",
+    "year": 2017,
+    "director": "Greta Gerwig",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "little-women",
+    "title": "Little Women",
+    "year": 2019,
+    "director": "Greta Gerwig",
+    "genres": [
+      "Drama",
+      "Romance",
+      "History"
+    ]
+  },
+  {
+    "id": "barbie",
+    "title": "Barbie",
+    "year": 2023,
+    "director": "Greta Gerwig",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "frances-ha",
+    "title": "Frances Ha",
+    "year": 2012,
+    "director": "Noah Baumbach",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": "whiplash",
+    "title": "Whiplash",
+    "year": 2014,
+    "director": "Damien Chazelle",
+    "genres": [
+      "Drama",
+      "Music"
+    ]
+  },
+  {
+    "id": "almost-famous",
+    "title": "Almost Famous",
+    "year": 2000,
+    "director": "Cameron Crowe",
+    "genres": [
+      "Music",
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "sing-street",
+    "title": "Sing Street",
+    "year": 2016,
+    "director": "John Carney",
+    "genres": [
+      "Music",
+      "Romance",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "moonlight",
+    "title": "Moonlight",
+    "year": 2016,
+    "director": "Barry Jenkins",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
+  },
+  {
+    "id": "get-out",
+    "title": "Get Out",
+    "year": 2017,
+    "director": "Jordan Peele",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "midsommar",
+    "title": "Midsommar",
+    "year": 2019,
+    "director": "Ari Aster",
+    "genres": [
+      "Horror",
+      "Drama"
+    ]
+  },
+  {
+    "id": "the-shining",
+    "title": "The Shining",
+    "year": 1980,
+    "director": "Stanley Kubrick",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "black-swan",
+    "title": "Black Swan",
+    "year": 2010,
+    "director": "Darren Aronofsky",
+    "genres": [
+      "Thriller",
+      "Horror",
+      "Drama"
+    ]
+  },
+  {
+    "id": "everything-everywhere",
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "director": "Daniel Kwan & Daniel Scheinert",
+    "genres": [
+      "Sci-Fi",
+      "Comedy",
+      "Action"
+    ]
+  },
+  {
+    "id": "aftersun",
+    "title": "Aftersun",
+    "year": 2022,
+    "director": "Charlotte Wells",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": "perfect-days",
+    "title": "Perfect Days",
+    "year": 2023,
+    "director": "Wim Wenders",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": "the-lunchbox",
+    "title": "The Lunchbox",
+    "year": 2013,
+    "director": "Ritesh Batra",
+    "genres": [
+      "Romance",
+      "Drama"
+    ]
+  },
+  {
+    "id": "three-idiots",
+    "title": "3 Idiots",
+    "year": 2009,
+    "director": "Rajkumar Hirani",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": "rrr",
+    "title": "RRR",
+    "year": 2022,
+    "director": "S. S. Rajamouli",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ]
+  },
+  {
+    "id": "zindagi-na-milegi-dobara",
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "director": "Zoya Akhtar",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "dil-chahta-hai",
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "director": "Farhan Akhtar",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ]
+  },
+  {
+    "id": "spider-verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "director": "Bob Persichetti, Peter Ramsey & Rodney Rothman",
+    "genres": [
+      "Animation",
+      "Action",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "id": "pulp-fiction",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "director": "Quentin Tarantino",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "good-will-hunting",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "director": "Gus Van Sant",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
+  },
+  {
+    "id": "the-truman-show",
+    "title": "The Truman Show",
+    "year": 1998,
+    "director": "Peter Weir",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Sci-Fi"
+    ]
+  }
+]

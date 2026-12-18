@@ -1,0 +1,107 @@
+{
+  "records": 1000209,
+  "adultRatings": 972998,
+  "reviewers": 5818,
+  "trainingPeople": 4654,
+  "testPeople": 1164,
+  "matchedCatalog": [
+    "Before Sunrise",
+    "Chungking Express",
+    "Almost Famous",
+    "The Shining",
+    "Pulp Fiction",
+    "Good Will Hunting",
+    "The Truman Show"
+  ],
+  "catalogSize": 56,
+  "catalogRatings": 6872,
+  "trainPairs": 50000,
+  "test": {
+    "pairs": 10000,
+    "agreement": 0.745,
+    "baseRate": {
+      "meanPrediction": 0.74648,
+      "brier": 0.18998,
+      "logLoss": 0.56777,
+      "rocAuc": 0.5
+    },
+    "current": {
+      "meanPrediction": 0.72743,
+      "brier": 0.19044,
+      "logLoss": 0.56811,
+      "rocAuc": 0.56292
+    },
+    "research": {
+      "meanPrediction": 0.7458,
+      "brier": 0.18794,
+      "logLoss": 0.56257,
+      "rocAuc": 0.56566
+    }
+  },
+  "oneFilm": {
+    "pairs": 868,
+    "agreement": 0.76498,
+    "baseRate": {
+      "meanPrediction": 0.74648,
+      "brier": 0.18013,
+      "logLoss": 0.54619,
+      "rocAuc": 0.5
+    },
+    "current": {
+      "meanPrediction": 0.6628,
+      "brier": 0.19348,
+      "logLoss": 0.57548,
+      "rocAuc": 0.52775
+    },
+    "research": {
+      "meanPrediction": 0.7455,
+      "brier": 0.17959,
+      "logLoss": 0.54481,
+      "rocAuc": 0.52775
+    }
+  },
+  "twoToFour": {
+    "pairs": 1808,
+    "agreement": 0.73507,
+    "baseRate": {
+      "meanPrediction": 0.74648,
+      "brier": 0.19487,
+      "logLoss": 0.5785,
+      "rocAuc": 0.5
+    },
+    "current": {
+      "meanPrediction": 0.69143,
+      "brier": 0.19891,
+      "logLoss": 0.5868,
+      "rocAuc": 0.54767
+    },
+    "research": {
+      "meanPrediction": 0.74545,
+      "brier": 0.19449,
+      "logLoss": 0.57754,
+      "rocAuc": 0.54123
+    }
+  },
+  "fiveOrMore": {
+    "pairs": 7324,
+    "agreement": 0.74508,
+    "baseRate": {
+      "meanPrediction": 0.74648,
+      "brier": 0.18994,
+      "logLoss": 0.56768,
+      "rocAuc": 0.5
+    },
+    "current": {
+      "meanPrediction": 0.74398,
+      "brier": 0.18799,
+      "logLoss": 0.56262,
+      "rocAuc": 0.5751
+    },
+    "research": {
+      "meanPrediction": 0.74592,
+      "brier": 0.18732,
+      "logLoss": 0.56098,
+      "rocAuc": 0.57497
+    }
+  }
+}

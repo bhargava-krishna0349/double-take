@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "method": "Logistic regression",
+  "source": "Synthetic pairs",
+  "target": "Ratings within one star on another film",
+  "historyCap": 12,
+  "weights": {
+    "meanGap": 0.2481019306,
+    "withinOne": 0.1223099267,
+    "exact": 0.1410818198,
+    "biasGap": -0.1823611138,
+    "tagAgreement": 0.3182941105,
+    "tagCoverage": 0.0290725713,
+    "evidence": 0.5503923779,
+    "gapEvidence": -0.4723984491,
+    "withinEvidence": 0.1122150312,
+    "tagEvidence": 0.4838260363
+  },
+  "intercept": 0.3633510297,
+  "trainingPairs": 50000,
+  "holdoutPairs": 10000,
+  "heldOut": {
+    "rocAuc": 0.68127,
+    "brier": 0.21184,
+    "logLoss": 0.61044
+  },
+  "constantBaseline": {
+    "rocAuc": 0.5,
+    "brier": 0.23312,
+    "logLoss": 0.659
+  }
+}
