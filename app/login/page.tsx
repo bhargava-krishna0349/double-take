@@ -1,9 +1,9 @@
 import {redirect} from 'next/navigation'
-import {chatGPTSignInPath,getChatGPTUser} from '../chatgpt-auth'
-import Welcome from '../welcome'
+import {currentOwner} from '../auth'
+import AccountForm from './form'
 export const dynamic='force-dynamic'
 export const metadata={title:'Sign in · Double Take'}
 export default async function LoginPage(){
- if(await getChatGPTUser())redirect('/discover')
- return <main className="entry"><Welcome signIn={chatGPTSignInPath()}/></main>
+ if(await currentOwner())redirect('/discover')
+ return <main className="entry"><AccountForm/></main>
 }

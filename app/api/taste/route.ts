@@ -1,9 +1,10 @@
+import {currentOwner} from '../../auth'
 import {env} from 'cloudflare:workers'
 import {operate,InputError,SessionChanged} from '../../../db/service'
 export const dynamic='force-dynamic'
 const reply=(body:unknown,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}})
 async function request(req:Request){
- const user=req.headers.get('oai-authenticated-user-id')
+ const user=await currentOwner()
  if(!user)return reply({error:'Sign in to save your reviews.'},401)
  const profile=req.headers.get('x-profile-id')
  if(!profile)return reply({error:'Please open your profile again.'},409)

@@ -231,7 +231,7 @@ export default function Cinema({profileId,signOut,signIn=''}:{profileId:string,s
  {modal==='install'&&<><h2>Keep Double Take handy</h2>
  <div className="step"><div><Smartphone/></div><div><b>On iPhone</b><p>Open this site in Safari, tap Share, then Add to Home Screen.</p></div></div>
  <div className="step"><div><Smartphone/></div><div><b>On Android</b><p>In Chrome, open the three-dot menu, then choose Add to Home screen or Install app.</p></div></div>
- <p>Your profile follows your ChatGPT account. If asked, sign in with the same account to pick up where you left off.</p>
+ <p>Your profile follows your verified Gmail address. If asked, sign in with the same account to pick up where you left off.</p>
  <button className="primary full" onClick={()=>open('account')}>Back to profile</button></>}
  {modal==='review'&&<Editor start={film} reviews={reviews} save={save} busy={busy} remove={id=>mutate('deleteReview',{film:id},()=>say('Review removed'))}/>}
  {modal==='how'&&<How review={()=>edit()}/>}

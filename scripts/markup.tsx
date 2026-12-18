@@ -6,8 +6,8 @@ import Welcome from '../app/welcome'
 import {Editor,Reviews} from '../app/ui'
 import {MatchCard,Opener} from '../app/deck'
 import {films,suggestions} from '../app/domain'
-const signIn='/signin-with-chatgpt?return_to=%2Fdiscover'
-const signOut='/signout-with-chatgpt?return_to=%2Flogin'
+const signIn='/login'
+const signOut='/api/auth'
 const home=render(<Cinema profileId="" signIn={signIn} signOut=""/>)
 for(const phrase of ['movie match','Sample profiles','FrameByFrame','Pass','Like','Undo last pass','92% taste match',signIn,'Sign in'])assert(home.includes(phrase),phrase)
 assert(!home.includes('NeonNoir'))

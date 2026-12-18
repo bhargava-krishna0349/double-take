@@ -9,7 +9,7 @@
     "dev": "node --import ./scripts/sites-env.mjs node_modules/vite/bin/vite.js dev",
     "build": "node --import ./scripts/sites-env.mjs node_modules/vite/bin/vite.js build && node scripts/package.mjs",
     "db:generate": "drizzle-kit generate",
-    "test": "node --import tsx scripts/check.ts && node --import tsx scripts/markup.tsx"
+    "test": "node --import tsx scripts/check.ts && node --import tsx scripts/markup.tsx && node --import tsx scripts/auth.ts"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

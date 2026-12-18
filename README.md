@@ -12,7 +12,14 @@
 
 ## Returning to Double Take
 
-The main page and /login skip the sign-in screen during a valid Sites session. When the provider asks you to sign in again, use the same ChatGPT account. On that Site your profile, alias, avatar, ratings, private notes, likes, blocks and matches are tied to that account in D1. Deleting your data resets it. The app does not save credentials, create login cookies or override provider expiry. Filters, the last tab, skipped profiles and example matches use separate per-profile storage on each device. Sign out on a shared phone.
+Create a Double Take account with a Gmail address and a unique password of at least 12 characters. Enter the six-digit code from your inbox. Returning members sign in with email and password. Sessions last until the access token expires. Signing out clears the browser cookie. Previous ChatGPT profiles remain separate in D1. Do not link them without proof of both identities.
+
+## Before deploying email login
+
+1. Use a dedicated Supabase project. Enable email and password signup, turn on **Confirm email**, disable other sign-in methods and set a 12-character minimum. Set the OTP length to six digits and expiry to 10 minutes. Configure rate limits for signup, verification and sign-in.
+2. Under Authentication ? Email Templates ? Confirm signup, include **{{ .Token }}** in the message body instead of a confirmation link. Configure [custom SMTP](https://supabase.com/docs/guides/auth/auth-smtp) with a verified sender to reach customers.
+3. Set SUPABASE_URL (https://PROJECT.supabase.co without trailing slash) and SUPABASE_PUBLISHABLE_KEY in the Worker environment, or .dev.vars locally. Use only a publishable key. Never commit credentials.
+4. Serve over HTTPS with public access to /login and /api/auth. A private host can still require its own login. Keep the DB binding. Verify signup, resend, sign out and returning sign-in against a real Gmail inbox in staging before switching production.
 
 ## Project layout
 
@@ -34,7 +41,7 @@ npm run build
 npm run dev
 ```
 
-Open the local address printed by Vite. The sample deck works without signing in. The sign-in and sign-out routes are provided by ChatGPT Sites in production. Use the live URL for real sign-in. The tests use separate in-memory profiles and SQLite to exercise the protected flows without requiring accounts. To prepare a new local D1 instance, run this after building.
+Open the local address printed by Vite. The sample deck works without signing in. Use the environment settings above for account testing. The tests use separate in-memory profiles and SQLite to exercise the protected flows without requiring accounts. To prepare a new local D1 instance, run this after building.
 
 ```sh
 node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js d1 execute DB --local --config dist/server/wrangler.json --persist-to .wrangler/state --file drizzle/0000_unusual_whirlwind.sql
@@ -44,7 +51,7 @@ Generate later additive migrations with npm run db:generate and apply pending mi
 
 ## Security and privacy
 
-The landing page shows only fictional profiles to signed-out visitors. The trusted hosting gateway supplies the site-specific oai-authenticated-user-id header. Never expose the Worker directly to clients able to set this header themselves. The app hashes that ID and ignores the visitor's full name and email. The protected /discover page uses the current identity. The API matches the authenticated visitor and an opaque profile ID to reject stale requests after account switches.
+The landing page shows only fictional profiles to signed-out visitors. The server validates the session with Supabase and derives ownership from the confirmed account ID. The protected /discover page uses the current identity. The API matches the authenticated visitor and an opaque profile ID to reject stale requests after account switches.
 
 Discovery only shares the alias, illustration, and ratings and reactions for shared films. Private notes stay off match cards. Database operators can access stored records, including notes and offered handles. A withdrawn handle is hidden in the app, though recipients may have saved it already.
 

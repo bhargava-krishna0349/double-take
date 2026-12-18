@@ -381,3 +381,10 @@ button.review,.connection-list button{min-width:0;overflow-wrap:anywhere}
 @media(max-width:920px){.example-label{top:16px;right:16px}}
 @media(max-width:730px){.example-label{top:12px;right:13px;font-size:.8rem}}
 @media(max-width:350px){.example-label{padding:6px 9px;right:10px}}
+
+.account label{display:block;text-align:left;font-weight:600}
+.account input{display:block;width:100%;margin:7px 0 16px;padding:13px;border:1px solid var(--border);border-radius:12px;background:#17121c;font-size:16px}
+.account button,.account>a,.account small{display:block;margin:14px auto 0}
+.account button.primary,.account button.secondary{display:flex}
+.account [role=status]{color:#ffbbca}
+.account p{overflow-wrap:anywhere}
