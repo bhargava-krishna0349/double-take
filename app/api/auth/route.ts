@@ -1,5 +1,5 @@
 import {cookies} from 'next/headers'
-import {env} from 'cloudflare:workers'
+import {env} from '../../backend'
 import {authenticate,cookieName} from '../../identity'
 export const dynamic='force-dynamic'
 export async function POST(req:Request){

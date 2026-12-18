@@ -1,0 +1,10 @@
+create schema double_take;
+revoke all on schema double_take from public, anon, authenticated;
+create table double_take.members(owner text not null unique,id text primary key,name text not null,avatar integer not null,active integer not null default 0);
+create table double_take.reviews(author text references double_take.members(id) on delete cascade,film text,rating real not null,tags text not null,note text not null,edited bigint not null,primary key(author,film));
+create index reviews_film on double_take.reviews(film);
+create table double_take.choices(sender text references double_take.members(id) on delete cascade,recipient text references double_take.members(id) on delete cascade,decision text not null,contact text,primary key(sender,recipient));
+create index choices_recipient on double_take.choices(recipient);
+alter table double_take.members enable row level security;
+alter table double_take.reviews enable row level security;
+alter table double_take.choices enable row level security;

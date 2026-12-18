@@ -42,7 +42,7 @@
   ],
   "exclude": [
     "node_modules",
-    "examples",
+    "supabase", "examples",
     "dist",
     ".vinext",
     ".wrangler",
